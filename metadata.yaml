@@ -1,0 +1,12 @@
+name: astrbot_plugin_jmcomic
+display_name: JMComic
+author: Soren
+version: 1.1.0
+description: JMComic漫画插件，支持分页搜索、详情查询、下载与PDF发送功能
+short_desc: 支持 JMComic 分页搜索、下载、PDF发送、代理与访问控制
+astrbot_version: ">=4.16,<5"
+support_platforms:
+  - aiocqhttp
+  - qq_official
+  - telegram
+  - discord

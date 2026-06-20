@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+
+# Local development / editor files
+.idea/
+.vscode/
+
+# Personal deployment helper
+sync.bat
+
+# Local environment
+.env
+*.bak
+
+# Runtime artifacts
+downloads/
+plugin_data/
+pdf/
+password_meta.json

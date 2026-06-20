@@ -1,0 +1,122 @@
+{
+  "proxy_enabled": {
+    "description": "启用代理",
+    "type": "bool",
+    "default": true,
+    "hint": "JMComic 默认依赖代理访问。关闭后将尝试直连，可能导致搜索、详情和下载失败。"
+  },
+  "proxy_url": {
+    "description": "统一代理地址",
+    "type": "string",
+    "default": "http://127.0.0.1:7897",
+    "hint": "同时用于 HTTP 和 HTTPS。默认使用 Clash 常见端口 7897。留空时才会使用下方分开的 HTTP/HTTPS 代理。"
+  },
+  "http_proxy": {
+    "description": "HTTP 代理地址",
+    "type": "string",
+    "default": "",
+    "hint": "仅在未设置统一代理地址时生效。"
+  },
+  "https_proxy": {
+    "description": "HTTPS 代理地址",
+    "type": "string",
+    "default": "",
+    "hint": "仅在未设置统一代理地址时生效。"
+  },
+  "auto_send_pdf": {
+    "description": "下载后自动生成并发送 PDF",
+    "type": "bool",
+    "default": true,
+    "hint": "开启后，/jm download 下载成功后会自动生成 PDF 并尝试作为文件发送到当前会话。"
+  },
+  "pdf_compress_images": {
+    "description": "PDF 合成前压缩图片",
+    "type": "bool",
+    "default": false,
+    "hint": "仅影响插件生成 PDF 的图片合并流程。JM 图片本身通常已经有较高压缩比，二次压缩可能只会降低画质、但未必明显减小 PDF，默认不推荐开启。"
+  },
+  "pdf_image_quality": {
+    "description": "PDF 图片压缩质量",
+    "type": "string",
+    "default": "85",
+    "hint": "JPEG 压缩质量，范围建议 1-95。数值越小体积越小、画质越低；85 是较平衡的默认值。"
+  },
+  "pdf_encrypt_enabled": {
+    "description": "为生成的 PDF 添加随机密码",
+    "type": "bool",
+    "default": false,
+    "hint": "开启后，仅对新生成或重新生成的 PDF 添加随机 4 位密码，并在发送文件后单独提示密码。已存在且未重生成的旧 PDF 不会自动补加密。"
+  },
+  "jm_target_whitelist": {
+    "description": "允许使用 /jm 的群号或用户列表",
+    "type": "list",
+    "default": [],
+    "hint": "默认留空即不限制。可填入多个群号或 QQ 号（也支持更完整的会话标识），填入后仅这些来源可以使用 /jm。在 WebUI 中逐项添加即可，无需手动处理逗号或换行。"
+  },
+  "download_msg_show_id": {
+    "description": "下载消息显示 JM ID",
+    "type": "bool",
+    "default": true,
+    "hint": "在下载成功的提示中是否显示本子 ID。"
+  },
+  "download_msg_show_author": {
+    "description": "下载消息显示作者",
+    "type": "bool",
+    "default": true,
+    "hint": "在下载成功的提示中是否显示作者。"
+  },
+  "download_msg_show_chapter_count": {
+    "description": "下载消息显示章节数",
+    "type": "bool",
+    "default": true,
+    "hint": "在下载成功的提示中是否显示章节数。"
+  },
+  "download_msg_show_page_count": {
+    "description": "下载消息显示总页数",
+    "type": "bool",
+    "default": true,
+    "hint": "在下载成功的提示中是否显示总页数（依赖 JMComic 版本，若无该字段将自动隐藏）。"
+  },
+  "download_msg_show_likes": {
+    "description": "下载消息显示点赞数",
+    "type": "bool",
+    "default": true,
+    "hint": "在下载成功的提示中是否显示点赞数（依赖 JMComic 版本，若无该字段将自动隐藏）。"
+  },
+  "download_msg_show_views": {
+    "description": "下载消息显示观看数",
+    "type": "bool",
+    "default": true,
+    "hint": "在下载成功的提示中是否显示观看数（依赖 JMComic 版本，若无该字段将自动隐藏）。"
+  },
+  "download_msg_show_pub_date": {
+    "description": "下载消息显示发布日期",
+    "type": "bool",
+    "default": true,
+    "hint": "在下载成功的提示中是否显示发布日期（依赖 JMComic 版本，若无该字段将自动隐藏）。"
+  },
+  "download_msg_show_tags": {
+    "description": "下载消息显示标签",
+    "type": "bool",
+    "default": true,
+    "hint": "在下载成功的提示中是否显示标签（JM 标签可能含 NSFW 内容，群聊场景可按需关闭）。"
+  },
+  "download_msg_tag_limit": {
+    "description": "标签最大显示数量",
+    "type": "int",
+    "default": 5,
+    "hint": "标签截断数（推荐 3-5 个避免消息过长，0 表示不限制）。"
+  },
+  "download_msg_show_description": {
+    "description": "下载消息显示简介",
+    "type": "bool",
+    "default": true,
+    "hint": "在下载成功的提示中是否显示简介。"
+  },
+  "download_msg_description_limit": {
+    "description": "简介最大显示字数",
+    "type": "int",
+    "default": 120,
+    "hint": "简介截断字数。"
+  }
+}
