@@ -1,5 +1,5 @@
 name: astrbot_plugin_jmcomic
-display_name: 禁漫传书
+display_name: JMComic 画匣
 author: Soren
 version: 1.1.0
 description: 分页搜索、下载禁漫本子并自动生成 PDF，支持白名单与管理员放行
