@@ -2,8 +2,8 @@ name: astrbot_plugin_jmcomic
 display_name: JMComic 画匣
 author: Soren
 version: 1.1.0
-description: 分页搜索、下载禁漫本子并自动生成 PDF，支持白名单与管理员放行
-short_desc: 搜索禁漫、下载本子、自动生成 PDF
+description: 分页搜索、下载本子并自动生成 PDF，支持白名单与管理员放行
+short_desc: 搜索本子、下载、自动生成 PDF
 repo: https://github.com/ChengZiiii/astrbot_plugin_jmcomic
 astrbot_version: ">=4.16,<5"
 support_platforms:
